@@ -1,0 +1,219 @@
+{
+ "version": 1,
+ "limits": {
+  "focus": 4,
+  "board": 7
+ },
+ "oath": {
+  "sworn": "2026-11-02",
+  "purpose": "Technology must be used to help the people that are running the processes.",
+  "vision": "Everyone in the valley can see a doctor within a week, whatever they can pay.",
+  "goals": [
+   {
+    "id": "G1",
+    "goal": "Open the Saturday clinic",
+    "done": [
+     {
+      "id": "G1.a",
+      "text": "Licensed, insured room open 40 Saturdays a year",
+      "met": null
+     },
+     {
+      "id": "G1.b",
+      "text": "Six clinicians signed on to a rota",
+      "met": {
+       "on": "2026-12-05",
+       "evidence": "Six signed rota agreements in the shared folder"
+      }
+     },
+     {
+      "id": "G1.c",
+      "text": "First 100 patients seen",
+      "met": null
+     }
+    ]
+   },
+   {
+    "id": "G2",
+    "goal": "Make it last",
+    "done": [
+     {
+      "id": "G2.a",
+      "text": "Twelve months of running costs pledged in writing",
+      "met": null
+     },
+     {
+      "id": "G2.b",
+      "text": "Someone other than Dr. Osei can run a Saturday",
+      "met": null,
+      "amendment": 1
+     }
+    ]
+   }
+  ],
+  "never": [
+   "Turn a patient away over money",
+   "Share patient details with a sponsor",
+   "Work Sundays: they belong to the family"
+  ],
+  "amendments": [
+   {
+    "on": "2026-11-20",
+    "change": "Added: someone other than Dr. Osei can run a Saturday",
+    "why": "One illness would close the clinic",
+    "cost": "Opening moves from January to February"
+   }
+  ]
+ },
+ "projects": [
+  {
+   "id": "P1",
+   "name": "Community hall lease",
+   "serves": [
+    "G1.a"
+   ],
+   "state": "focus",
+   "next": "Send the signed floor plan to the insurer",
+   "threads": [
+    {
+     "title": "Insurance quote",
+     "open": true
+    },
+    {
+     "title": "Wheelchair ramp",
+     "open": true
+    }
+   ]
+  },
+  {
+   "id": "P2",
+   "name": "Patient outreach",
+   "serves": [
+    "G1.c"
+   ],
+   "state": "focus",
+   "next": "Agree the referral wording with the food bank",
+   "threads": [
+    {
+     "title": "Food bank referrals",
+     "open": true
+    }
+   ]
+  },
+  {
+   "id": "P3",
+   "name": "Founding donors",
+   "serves": [
+    "G2.a",
+    "G1.a"
+   ],
+   "state": "focus",
+   "next": "Ask the credit union for its answer"
+  },
+  {
+   "id": "P4",
+   "name": "Clinic licence",
+   "serves": [
+    "G1.a"
+   ],
+   "state": "waiting",
+   "waiting_on": "the health authority",
+   "next": "Book the inspection"
+  },
+  {
+   "id": "P5",
+   "name": "Clinician rota",
+   "serves": [
+    "G1.b"
+   ],
+   "state": "finished"
+  },
+  {
+   "id": "P6",
+   "name": "Custom booking app",
+   "serves": [],
+   "state": "parked",
+   "why": "A shared calendar already does the job",
+   "on": "2026-12-12"
+  },
+  {
+   "id": "P7",
+   "name": "Podcast on rural health",
+   "serves": [],
+   "state": "parked",
+   "why": "Serves no condition in the oath",
+   "on": "2026-12-15"
+  }
+ ],
+ "sessions": [
+  {
+   "on": "2026-11-04",
+   "project": "P1",
+   "did": "Viewed three halls, chose the one on Maple Street",
+   "verdict": "toward"
+  },
+  {
+   "on": "2026-11-09",
+   "project": "P3",
+   "did": "Wrote the one-page case for support",
+   "verdict": "toward"
+  },
+  {
+   "on": "2026-11-14",
+   "project": "P5",
+   "did": "Two nurses and a GP joined",
+   "verdict": "toward"
+  },
+  {
+   "on": "2026-11-18",
+   "project": "P1",
+   "did": "Fixed the hall's fire exit signs",
+   "verdict": "detour",
+   "why": "The insurer won't quote without them"
+  },
+  {
+   "on": "2026-11-25",
+   "project": "P3",
+   "did": "Credit union meeting",
+   "verdict": "toward"
+  },
+  {
+   "on": "2026-11-28",
+   "project": "P1",
+   "did": "Lease terms agreed",
+   "verdict": "toward"
+  },
+  {
+   "on": "2026-12-05",
+   "project": "P5",
+   "did": "Sixth clinician signed",
+   "verdict": "toward"
+  },
+  {
+   "on": "2026-12-08",
+   "project": "P2",
+   "did": "Flyer translated into three languages",
+   "verdict": "toward"
+  },
+  {
+   "on": "2026-12-12",
+   "project": "P2",
+   "did": "Sketched screens for a booking app",
+   "verdict": "drift",
+   "why": "A shared calendar already does the job"
+  },
+  {
+   "on": "2026-12-15",
+   "project": "P1",
+   "did": "Floor plan drawn",
+   "verdict": "toward"
+  },
+  {
+   "on": "2026-12-18",
+   "project": "P2",
+   "did": "Compared booking app builders again",
+   "verdict": "drift",
+   "why": "The app was already parked on Dec 12"
+  }
+ ]
+}

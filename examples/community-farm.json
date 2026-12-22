@@ -1,0 +1,241 @@
+{
+ "version": 1,
+ "limits": {
+  "focus": 4,
+  "board": 7
+ },
+ "oath": {
+  "sworn": "2026-02-02",
+  "purpose": "Technology must be used to help the people that are running the processes.",
+  "vision": "Neighbours grow, share and learn about food together, on park land that belongs to all of them.",
+  "goals": [
+   {
+    "id": "G1",
+    "goal": "Grow and share",
+    "done": [
+     {
+      "id": "G1.a",
+      "text": "A farm stand open every Saturday, May to October",
+      "met": null
+     },
+     {
+      "id": "G1.b",
+      "text": "One crate in ten goes to the food bank, all season",
+      "met": null
+     }
+    ]
+   },
+   {
+    "id": "G2",
+    "goal": "Teach",
+    "done": [
+     {
+      "id": "G2.a",
+      "text": "Twelve school classes plant and harvest a bed",
+      "met": null
+     },
+     {
+      "id": "G2.b",
+      "text": "Twenty volunteers can lead a work party alone",
+      "met": {
+       "on": "2026-07-11",
+       "evidence": "Twenty names on the signed-off leader list in the tool shed"
+      }
+     }
+    ]
+   },
+   {
+    "id": "G3",
+    "goal": "Pay our own way",
+    "done": [
+     {
+      "id": "G3.a",
+      "text": "Stand sales cover the season's seeds, tools and wages",
+      "met": null
+     }
+    ]
+   }
+  ],
+  "never": [
+   "Spray synthetic pesticides",
+   "Close the park path to the public",
+   "Let volunteers replace a paid farmer"
+  ],
+  "amendments": []
+ },
+ "projects": [
+  {
+   "id": "P1",
+   "name": "Saturday farm stand",
+   "serves": [
+    "G1.a",
+    "G3.a"
+   ],
+   "state": "focus",
+   "next": "Post the August stand rota in the shed",
+   "threads": [
+    {
+     "title": "August rota",
+     "open": true
+    },
+    {
+     "title": "Shade tent",
+     "open": true
+    }
+   ]
+  },
+  {
+   "id": "P2",
+   "name": "Food bank crates",
+   "serves": [
+    "G1.b"
+   ],
+   "state": "focus",
+   "next": "Move pickup to Saturday at 2 pm, after the stand closes"
+  },
+  {
+   "id": "P3",
+   "name": "School beds",
+   "serves": [
+    "G2.a"
+   ],
+   "state": "waiting",
+   "waiting_on": "schools to return in September",
+   "next": "Confirm the last four classes"
+  },
+  {
+   "id": "P4",
+   "name": "Volunteer leader training",
+   "serves": [
+    "G2.b"
+   ],
+   "state": "focus",
+   "next": "Thank the trainers and close this project"
+  },
+  {
+   "id": "P5",
+   "name": "Season budget",
+   "serves": [
+    "G3.a"
+   ],
+   "state": "focus",
+   "next": "Compare July sales with the wage bill"
+  },
+  {
+   "id": "P6",
+   "name": "Drip irrigation",
+   "serves": [
+    "G1.a"
+   ],
+   "state": "waiting",
+   "waiting_on": "the city's water permit",
+   "next": "Lay hose in the north beds"
+  },
+  {
+   "id": "P7",
+   "name": "Harvest-tracking app",
+   "serves": [],
+   "state": "parked",
+   "why": "The clipboard works, and nobody in the beds asked for an app",
+   "on": "2026-06-20"
+  },
+  {
+   "id": "P8",
+   "name": "Rooftop beehives",
+   "serves": [],
+   "state": "parked",
+   "why": "Lovely, but serves no condition this season",
+   "on": "2026-05-23"
+  },
+  {
+   "id": "P9",
+   "name": "Second site at the high school",
+   "serves": [],
+   "state": "parked",
+   "why": "Look again once this site pays its own way",
+   "on": "2026-07-04"
+  }
+ ],
+ "sessions": [
+  {
+   "on": "2026-02-21",
+   "project": "P5",
+   "did": "Listed the season's costs with the farmer",
+   "verdict": "toward"
+  },
+  {
+   "on": "2026-03-14",
+   "project": "P3",
+   "did": "Eight classes booked",
+   "verdict": "toward"
+  },
+  {
+   "on": "2026-03-28",
+   "project": "P4",
+   "did": "First six volunteers trained",
+   "verdict": "toward"
+  },
+  {
+   "on": "2026-04-18",
+   "project": "P1",
+   "did": "Repaired the washing station",
+   "verdict": "detour",
+   "why": "Nothing can be sold until it can be washed"
+  },
+  {
+   "on": "2026-05-02",
+   "project": "P1",
+   "did": "Opened the stand",
+   "verdict": "toward"
+  },
+  {
+   "on": "2026-05-16",
+   "project": "P4",
+   "did": "Eight more volunteers trained",
+   "verdict": "toward"
+  },
+  {
+   "on": "2026-05-30",
+   "project": "P2",
+   "did": "Agreed crates and pickup with the food bank",
+   "verdict": "toward"
+  },
+  {
+   "on": "2026-06-06",
+   "project": "P6",
+   "did": "Drew the hose layout for the permit",
+   "verdict": "toward"
+  },
+  {
+   "on": "2026-06-20",
+   "project": "P2",
+   "did": "Compared harvest-tracking apps",
+   "verdict": "drift",
+   "why": "Crew already count crates on a clipboard"
+  },
+  {
+   "on": "2026-06-27",
+   "project": "P2",
+   "did": "Added a food bank column to the clipboard",
+   "verdict": "toward"
+  },
+  {
+   "on": "2026-07-04",
+   "project": "P5",
+   "did": "June sales counted and matched to costs",
+   "verdict": "toward"
+  },
+  {
+   "on": "2026-07-11",
+   "project": "P4",
+   "did": "Last six volunteers signed off",
+   "verdict": "toward"
+  },
+  {
+   "on": "2026-07-18",
+   "project": "P1",
+   "did": "Moved the till to the shady side",
+   "verdict": "toward"
+  }
+ ]
+}

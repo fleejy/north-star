@@ -1,0 +1,11 @@
+{
+  "name": "north-star",
+  "version": "0.1.0",
+  "description": "Keep many projects and sessions pointed at one goal, on one small board. Catches scope creep and drift.",
+  "author": {
+    "name": "fleejy",
+    "url": "https://github.com/fleejy"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/fleejy/north-star"
+}

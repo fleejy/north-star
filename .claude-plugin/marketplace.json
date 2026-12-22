@@ -1,0 +1,16 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "north-star",
+  "description": "Keep many projects and sessions pointed at one goal, on one small board. Catches scope creep and drift.",
+  "owner": {
+    "name": "fleejy"
+  },
+  "plugins": [
+    {
+      "name": "north-star",
+      "description": "Keep many projects and sessions pointed at one goal, on one small board. Catches scope creep and drift.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
